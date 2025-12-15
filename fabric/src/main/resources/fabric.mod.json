@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "villager_tradings",
+  "version": "${version}",
+  "name": "Villager Tradings",
+  "description": "Custom trading villagers with configurable trades.",
+  "authors": [
+    "Me!"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/villager_tradings/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "eu.pankraz01.alloutstats.fabric.VillagerTradingsFabric"
+    ],
+    "client": [
+      "eu.pankraz01.alloutstats.fabric.client.VillagerTradingsFabricClient"
+    ]
+  },
+  "mixins": [
+    "villager_tradings.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.2",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "architectury": ">=13.0.8",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

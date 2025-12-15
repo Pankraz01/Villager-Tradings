@@ -1,0 +1,9 @@
+{
+  "custom_villager": {
+    "sounds": [
+      "villager_tradings:villager_ambient1",
+      "villager_tradings:villager_ambient2",
+      "villager_tradings:villager_ambient3"
+    ]
+  }
+}

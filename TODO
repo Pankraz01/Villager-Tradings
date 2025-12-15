@@ -1,0 +1,4 @@
+# Erledigt
+- Invulnerable-Einstellung greift jetzt serverseitig (Damage-Events) und lässt nur DamageTypes durch, die Invulnerability bypassen.
+- Tote Custom-Villager werden aus Trade-Storage und Tracking entfernt.
+- Tradescreen nutzt ein Inventar-ähnliches Panel ohne pitch-black Vollbildoverlay.
